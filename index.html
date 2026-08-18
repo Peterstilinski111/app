@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STRATO Webmail – Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <a class="logo" href="#" aria-label="STRATO home">
+      <span class="logo-mark" aria-hidden="true">
+        <span class="sq sq-back"></span>
+        <span class="sq sq-front"></span>
+      </span>
+      <span class="logo-text">STRATO</span>
+    </a>
+
+    <nav class="header-nav" aria-label="Header">
+      <a class="nav-item" href="#">
+        <svg viewBox="0 0 24 24" class="nav-icon" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" fill="currentColor"/>
+          <text x="12" y="16.5" text-anchor="middle" font-size="13" font-weight="700" fill="#f7f8fb" font-family="Open Sans, sans-serif">?</text>
+        </svg>
+        <span>Help &amp; Contact</span>
+      </a>
+
+      <div class="nav-lang-wrap">
+        <button class="nav-item nav-lang" id="langToggle" type="button" aria-haspopup="true" aria-expanded="false">
+          <svg viewBox="0 0 24 24" class="nav-icon" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9z"/>
+          </svg>
+          <span id="langLabel">English (UK)</span>
+          <svg viewBox="0 0 24 24" class="chevron" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 9l6 6 6-6"/>
+          </svg>
+        </button>
+        <ul class="lang-menu" id="langMenu" hidden>
+          <li><button type="button" data-lang="English (UK)">English (UK)</button></li>
+          <li><button type="button" data-lang="English (US)">English (US)</button></li>
+          <li><button type="button" data-lang="Deutsch">Deutsch</button></li>
+          <li><button type="button" data-lang="Español">Español</button></li>
+        </ul>
+      </div>
+
+      <a class="nav-item" href="#">
+        <svg viewBox="0 0 24 24" class="nav-icon" fill="currentColor" aria-hidden="true">
+          <circle cx="12" cy="8" r="4.2"/>
+          <path d="M4 20c0-4.4 3.6-7 8-7s8 2.6 8 7v1H4v-1z"/>
+        </svg>
+        <span>Customer Login</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- ===== Login panel ===== -->
+  <main class="login-main">
+    <section class="login-panel" aria-labelledby="loginTitle">
+      <p class="brand-line">STRATO Webmail</p>
+      <h1 class="login-title" id="loginTitle">LOGIN</h1>
+
+      <form id="loginForm" novalidate>
+        <label class="field" for="email">
+          <svg viewBox="0 0 24 24" class="field-icon" fill="currentColor" aria-hidden="true">
+            <path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.3 2 7.7 6.2L19.7 7H4.3zM20 8.6l-7.4 6a1 1 0 0 1-1.2 0L4 8.6V17h16V8.6z"/>
+          </svg>
+          <input id="email" name="email" type="email" placeholder="E-mail address" autocomplete="username">
+        </label>
+
+        <label class="field" for="password">
+          <svg viewBox="0 0 24 24" class="field-icon" fill="currentColor" aria-hidden="true">
+            <path d="M12 2a5 5 0 0 1 5 5v3h1a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1h1V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v3h6V7a3 3 0 0 0-3-3z"/>
+          </svg>
+          <input id="password" name="password" type="password" placeholder="Password" autocomplete="current-password">
+        </label>
+
+        <a class="forgot" href="#">Forgot your password?</a>
+
+        <label class="stay" for="stay">
+          <input type="checkbox" id="stay" checked>
+          <span class="box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4.5 12.5l5 5 10-11"/>
+            </svg>
+          </span>
+          <span class="stay-text">Stay signed in</span>
+        </label>
+
+        <button type="submit" class="signin">Sign in</button>
+
+        <p class="demo-note" id="demoNote" role="status" hidden></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <nav class="footer-links" aria-label="Footer">
+      <a href="#">STRATO-HOSTING.co.uk</a>
+      <span class="sep" aria-hidden="true"></span>
+      <a href="#">Terms &amp; Conditions</a>
+      <span class="sep" aria-hidden="true"></span>
+      <a href="#">Privacy Policy</a>
+      <span class="sep" aria-hidden="true"></span>
+      <a href="#">Imprint</a>
+    </nav>
+    <div class="footer-meta">
+      <span>© 2026 Open-Xchange GmbH</span>
+      <span>Version: 8.46.7</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
